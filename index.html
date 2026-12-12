@@ -166,6 +166,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
 .wa .hrs{margin-top:12px;font-size:14px}
 .thq .bgst{position:absolute;inset-inline-end:-60px;top:-60px;width:320px;height:320px;opacity:.08}
 @media(max-width:760px){.badge{font-size:13.5px}.thq .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(22px,7.4vw,40px)}}
+.rs{background:var(--bg)}
+.rhead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.rnote{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;color:var(--mute)}
+.rnote b{color:var(--ink)}
+.route{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 22px;counter-reset:r}
+.route li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 22px 22px;counter-increment:r}
+.route li::before{content:counter(r,arabic-indic);position:absolute;top:-16px;inset-inline-start:20px;width:36px;height:36px;border-radius:50%;background:#1d3346;color:#e3c98a;font:700 17px/36px "Readex Pro",sans-serif;text-align:center;box-shadow:0 0 0 5px var(--bg)}
+.route li.key{background:#1d3346;border-color:#1d3346;color:#fff}
+.route li.key p{color:#c9d6e0}
+.route li.key::before{background:#e3c98a;color:#1d3346}
+.route h3{margin:6px 0 6px;font-size:19px}
+.route p{color:var(--mute);font-size:15px}
+.route .tg2{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.route .tg2 span{font-size:13px;border-radius:999px;padding:2px 10px;background:var(--mint)}
+.route li.key .tg2 span{background:rgba(255,255,255,.12)}
+.rcta{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(135deg,#21405a,#1d3346);color:#fff;border-radius:22px;padding:24px 28px}
+.rcta h3{font-size:22px}
+.rcta p{color:#c9d6e0;font-size:15px;margin-top:4px}
+.rcta .btn{background:#25a36a;color:#fff}
+@media(max-width:900px){.route{grid-template-columns:repeat(2,minmax(0,1fr))}.rhead{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.route{grid-template-columns:minmax(0,1fr)}}
 .cgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
 .cgrid2>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
 .chk{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
@@ -191,7 +212,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
   <div class="wrap">
     <a class="logo" href="#top"><svg width="34" height="34" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star8" fill="#4fb3a6"/><text x="0" y="30" text-anchor="middle" font-size="86" font-family="Readex Pro" font-weight="700" fill="#1d3346">ج</text></svg>د. جبريل العبدلي</a>
     <div class="links">
-      <a href="#about">نبذة</a><a href="#services">الخدمات</a><a href="#journey">المسيرة</a><a href="#work">الإنجازات</a><a href="#creds">الاعتمادات</a><a href="#thiqa">ثقة</a><a href="#contact">تواصل</a>
+      <a href="#about">نبذة</a><a href="#services">الخدمات</a><a href="#research">الباحثين</a><a href="#journey">المسيرة</a><a href="#work">الإنجازات</a><a href="#creds">الاعتمادات</a><a href="#thiqa">ثقة</a><a href="#contact">تواصل</a>
     </div>
   </div>
 </nav>
@@ -263,6 +284,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
     <h2>مجالات الخبرة التدريبية والاستشارية</h2>
     <p class="lead">للمدارس وإدارات التعليم والجمعيات والمؤسسات التعليمية.</p>
     <div class="sgrid" id="sgrid"></div>
+  </div>
+</section>
+
+<section class="band rs" id="research">
+  <div class="wrap">
+    <div class="rhead">
+      <div>
+        <h2>خدمات الباحثين</h2>
+        <p class="lead">مرافقة علمية لطلاب الماجستير والدكتوراه في كل مراحل الرسالة، من اختيار الفكرة حتى المناقشة والنشر. خبرة باحث خاض الرحلة نفسها في المناهج وطرق التدريس.</p>
+      </div>
+      <p class="rnote"><b>منهجنا:</b> إرشاد واستشارة وتدريب ومراجعة، والباحث هو صاحب العمل وكاتبه، وفق أخلاقيات البحث العلمي وأنظمة الجامعات.</p>
+    </div>
+    <ol class="route">
+      <li><h3>الفكرة والعنوان</h3><p>استكشاف الفجوة البحثية، وصياغة مشكلة واضحة وعنوان دقيق قابل للبحث.</p><div class="tg2"><span>الفجوة البحثية</span><span>المشكلة</span><span>العنوان</span></div></li>
+      <li><h3>خطة البحث (المخطط)</h3><p>بناء الخطة: الأسئلة والفروض والأهداف والأهمية والحدود والمصطلحات، جاهزة للعرض على القسم.</p><div class="tg2"><span>الأسئلة والفروض</span><span>المصطلحات</span><span>السمنار</span></div></li>
+      <li><h3>الإطار النظري والدراسات السابقة</h3><p>منهجية البحث في قواعد البيانات، وتنظيم الأدبيات، والتعقيب على الدراسات وإبراز موقع دراستك.</p><div class="tg2"><span>قواعد البيانات</span><span>التعقيب</span><span>المصفوفة</span></div></li>
+      <li><h3>المنهج والعينة</h3><p>اختيار المنهج والتصميم المناسب، وتحديد المجتمع والعينة وطرق اختيارها وحجمها.</p><div class="tg2"><span>شبه التجريبي</span><span>الوصفي</span><span>المختلط</span></div></li>
+      <li class="key"><h3>بناء الأدوات وتحكيمها</h3><p>تصميم الاستبانات والاختبارات والمقاييس وبطاقات الملاحظة والبرامج التدريسية، وإدارة التحكيم والتطبيق الاستطلاعي.</p><div class="tg2"><span>الصدق والثبات</span><span>التحكيم</span><span>التطبيق الاستطلاعي</span></div></li>
+      <li class="key"><h3>التحليل الإحصائي</h3><p>اختيار الأساليب الإحصائية المناسبة وتنفيذها وقراءة المخرجات بدقة، مع شرح كل خطوة للباحث.</p><div class="tg2"><span>SPSS</span><span>حجم الأثر</span><span>AMOS</span></div></li>
+      <li><h3>النتائج والتوصيات</h3><p>عرض النتائج في جداول وأشكال واضحة، وتفسيرها وربطها بالأدب النظري، وصياغة التوصيات والمقترحات.</p><div class="tg2"><span>التفسير</span><span>المناقشة</span><span>المقترحات</span></div></li>
+      <li><h3>الضبط والتدقيق والتوثيق</h3><p>التدقيق اللغوي، والتنسيق وفق دليل الجامعة، والتوثيق بنظام APA، وفحص الاقتباس والملخصين العربي والإنجليزي.</p><div class="tg2"><span>APA 7</span><span>التنسيق</span><span>الملخص</span></div></li>
+      <li><h3>المناقشة والنشر</h3><p>تجهيز عرض المناقشة والتدرّب على الأسئلة المتوقعة، وتحويل الرسالة إلى بحث محكّم واختيار المجلة المناسبة.</p><div class="tg2"><span>عرض المناقشة</span><span>بحث مستل</span><span>النشر</span></div></li>
+    </ol>
+    <div class="rcta">
+      <div><h3>في أي مرحلة أنت الآن؟</h3><p>أرسل مرحلتك وتخصصك عبر مكتب ثقة، ونحدد معك الخدمة المناسبة.</p></div>
+      <a class="btn" href="https://wa.me/966531531267?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>اطلب خدمة بحثية</a>
+    </div>
   </div>
 </section>
 
@@ -420,12 +468,12 @@ $("pgrid").innerHTML=P.map(x=>`<article class="pj"><b>${esc(x.n)}</b><h3>${esc(x
 $("certs").innerHTML=C.map(x=>`<li>${esc(x)}</li>`).join("");
 $("mems").innerHTML=M.map(x=>`<li>${esc(x)}</li>`).join("");
 let rg="";for(let i=0;i<48;i++){rg+=`<line x1="260" y1="34" x2="260" y2="${i%2?50:62}" transform="rotate(${i*7.5} 260 270)"/>`}rg+=`<circle cx="260" cy="270" r="236"/><circle cx="260" cy="270" r="200" stroke-dasharray="2 10"/>`;$("ring").innerHTML=rg;
-const sv=$("sv");sv.innerHTML=S.map(s=>`<option>${esc(s.t)}</option>`).join("")+"<option>أخرى</option>";
+const sv=$("sv");sv.innerHTML=S.map(s=>`<option>${esc(s.t)}</option>`).join("")+"<option>خدمات الباحثين</option><option>أخرى</option>";
 $("yr").textContent=new Date().getFullYear();
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 if("IntersectionObserver" in window){
   document.documentElement.classList.add("js");
-  const targets=[...document.querySelectorAll(".band h2,.band .lead,.s,.ti,.pj,.q,.cgrid2>div,.st,.facts,#cbar")];
+  const targets=[...document.querySelectorAll(".band h2,.band .lead,.s,.ti,.pj,.q,.cgrid2>div,.st,.facts,#cbar,.route li,.rcta,.rnote")];
   targets.forEach(el=>el.classList.add("rv"));
   const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
   targets.forEach(el=>io.observe(el));
