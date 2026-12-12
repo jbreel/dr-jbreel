@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>د. جبريل العبدلي</title>
+<meta name="claude:search" content="موقع شخصي احترافي باللغة العربية لمشرف تربوي ومدرب معتمد يعرض النبذة والمسيرة المهنية والمؤهلات والخدمات التدريبية والاستشارية والاعتمادات ونموذج تواصل عبر واتساب. تصميم هادئ بأزرق رمادي عميق ولمسة فيروزية مع صورة شخصية داخل نجمة هندسية ثمانية. يشبه سيرة ذاتية إلكترونية أو صفحة بورتفوليو لمستشار تعليمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident personal brand page, calm and premium, not loud
+   IDEA an embossed personal seal: an eight-point geometric star that stamps every section
+   PICTURE a large layered star seal with the monogram at its heart, rings turning slowly
+   COLOUR calm deep slate-blue ground, white ink, mist support, soft teal accent for actions
+   TYPE Readex Pro for titles + IBM Plex Sans Arabic for text
+   LAYOUT laptop: name and pitch right, seal left, stats strip under; phone: name, seal, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1822);--ink:light-dark(#15222e,#e9f2ef);--mute:light-dark(#53626f,#a3b2bf);--em:#1d3346;--em2:#2b4a63;--mint:light-dark(#e8eff4,#1a2a37);--coral:#4fb3a6;--line:light-dark(#e1e8ee,#24384a);--card:light-dark(#f5f8fa,#132230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.lead{color:var(--mute);max-width:60ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans Arabic",sans-serif;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn.pri{background:var(--coral);color:#0e1f2b}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn.dark{background:var(--em);color:#fff}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--em);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Readex Pro",sans-serif;text-decoration:none}
+.links{display:flex;gap:4px 20px;flex-wrap:wrap;margin-inline-start:auto;font-size:15px}
+.links a{text-decoration:none;opacity:.85;padding:8px 0}
+.links a:hover{opacity:1}
+/* hero */
+.hero{background:var(--em);color:#fff;padding-top:clamp(32px,5vw,72px);padding-bottom:0;position:relative}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hgrid>.fig{align-self:end}
+.hello{color:#a9c9dc;font-weight:600;margin-bottom:10px}
+.hero h1{font-size:clamp(26px,3.9vw,54px);font-weight:700;line-height:1.15;white-space:nowrap}
+.role{font:600 clamp(20px,2.4vw,28px) "Readex Pro",sans-serif;margin-top:14px;color:#dbe7ef}
+.pitch{margin-top:18px;max-width:52ch;color:#c9d6e0;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.seal{width:100%;max-width:500px;aspect-ratio:520/600;margin-inline:auto;display:block;align-self:end;margin-bottom:-1px}
+.seal .spin{transform-origin:260px 270px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.seal .spin{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));margin-top:0;border-top:1px solid rgba(255,255,255,.18)}
+.strip div{padding:22px 4px 26px;border-inline-start:1px solid rgba(255,255,255,.18);padding-inline-start:20px}
+.strip div:first-child{border-inline-start:0;padding-inline-start:0}
+.strip b{display:block;font:700 22px "Readex Pro",sans-serif}
+.strip span{color:#a9bccb;font-size:15px}
+.note{font-size:13px;color:#93a8b8;padding-block:10px 18px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about p+p{margin-top:14px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 28px;align-self:start}
+.facts dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px}
+.facts dt{color:var(--mute);font-size:15px}
+.facts dd{margin:0;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tags span{background:var(--mint);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+/* services */
+.svc{background:var(--mint)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.s{background:var(--bg);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.s svg{width:52px;height:52px}
+.s p{color:var(--mute);font-size:16px}
+.s ul{margin:4px 0 0;padding-inline-start:18px;font-size:15px}
+/* timeline */
+.tl{margin-top:36px;display:grid;gap:0}
+.ti{display:grid;grid-template-columns:9em minmax(0,1fr);gap:24px;padding-block:24px;border-top:1px solid var(--line)}
+.ti time{font:600 16px "Readex Pro",sans-serif;color:var(--em2);white-space:nowrap}
+:root[data-theme=dark] .ti time{color:#a9c9dc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ti time{color:#a9c9dc}}
+.ti h3{margin-bottom:4px}
+.ti .org{color:var(--mute);font-size:15px;margin-bottom:8px}
+/* work */
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.w{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column}
+.w svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.w div{padding:20px 22px 24px}
+.w small{color:var(--coral);font-weight:600;font-size:14px}
+.w p{color:var(--mute);font-size:15px;margin-top:6px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px;counter-reset:st}
+.st{border-top:4px solid var(--em2);padding-top:18px}
+.st b{display:block;font:700 34px "Readex Pro",sans-serif;color:var(--coral);line-height:1}
+.st h3{margin:10px 0 6px}
+.st p{color:var(--mute);font-size:16px}
+/* contact */
+.contact{background:var(--em);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.contact .lead{color:#c9d6e0}
+.ch{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
+.ch a{display:flex;align-items:center;gap:14px;min-height:52px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.07);text-decoration:none}
+.ch a:hover{background:rgba(255,255,255,.13)}
+.ch span{color:#a9bccb;font-size:15px;margin-inline-start:auto;direction:ltr}
+form{background:#fff;color:#15222e;border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;align-self:start}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea,select{font:16px "IBM Plex Sans Arabic",sans-serif;padding:12px 14px;border:1.5px solid #cdd7df;border-radius:12px;background:#fff;color:#15222e;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ok{background:#e6f4f2;color:#1d3346;border-radius:12px;padding:12px 14px;font-size:15px}
+.ok[hidden]{display:none}
+.ok a{font-weight:600}
+footer{background:#142636;color:#a9c7bd;font-size:15px;padding-inline:max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;min-height:72px;padding-block:16px}
+@media(max-width:900px){.sgrid,.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hgrid,.about,.cgrid{grid-template-columns:minmax(0,1fr)}.seal{max-width:340px}.links{display:none}}
+@media(max-width:600px){.sgrid,.wgrid,.steps,.row2{grid-template-columns:minmax(0,1fr)}.ti{grid-template-columns:minmax(0,1fr);gap:4px}.strip div{border-inline-start:0;padding-inline-start:0;border-top:1px solid rgba(255,255,255,.12)}.strip div:first-child{border-top:0}}
+.pp{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin-bottom:18px;border:3px solid var(--mint)}
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.q{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.q b{display:inline-block;background:#1d3346;color:#fff;border-radius:999px;padding:2px 14px;font-size:14px;margin-bottom:12px}
+.q p{color:var(--mute);font-size:15px;margin-top:6px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.pj{background:var(--bg);border-radius:20px;padding:26px}
+.pj b{display:block;font:700 34px "Readex Pro",sans-serif;color:#2e8b80;line-height:1.1;margin-bottom:8px}
+.pj p{color:var(--mute);font-size:15px;margin-top:6px}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.strip b{color:#e3c98a}
+.pj b{color:#b08a3e}
+.cbar{margin-top:30px}
+.cbar .bar{display:flex;height:46px;border-radius:12px;overflow:hidden;direction:ltr;background:var(--line)}
+.cbar .bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;transition:flex-grow 1.4s cubic-bezier(.2,.7,.2,1)}
+.cbar .yrs{position:relative;height:22px;direction:ltr;font-size:13px;color:var(--mute);margin-top:6px}
+.cbar .yrs span{position:absolute;transform:translateX(-50%)}
+.cbar .yrs span:first-child{transform:none}
+.cbar .yrs span:last-child{transform:translateX(-100%)}
+.cbar .lg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--mute);margin-top:6px}
+.cbar .lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .cbar:not(.in) .bar div{flex-grow:0!important}
+.js .ti.rv{transform:translateX(-14px)}
+.js .ti.rv.in{transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.js .cbar:not(.in) .bar div{flex-grow:initial!important}.cbar .bar div{transition:none}}
+@media(max-width:600px){.cbar .bar div{font-size:12px}.cbar .bar .sm{font-size:0}}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:8px 16px 8px 12px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:15px}
+.badge b{color:#e3c98a;font-weight:600}
+.thq{background:linear-gradient(135deg,#21405a,#1d3346);color:#fff;position:relative;overflow:hidden}
+.thq .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.thq .mark{display:flex;align-items:center;gap:16px}
+.thq .mark svg{width:72px;height:72px;flex:none}
+.thq .nm{font:700 clamp(30px,4vw,46px)/1.1 "Readex Pro",sans-serif}
+.thq .lic{display:inline-block;margin-top:8px;background:#e3c98a;color:#1d3346;font-weight:600;font-size:14px;border-radius:999px;padding:3px 14px}
+.thq p.d{color:#c9d6e0;margin-top:18px;max-width:56ch}
+.thq ul{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.thq ul li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 14px;font-size:15px}
+.wa{background:#fff;color:#15222e;border-radius:22px;padding:28px;text-align:center}
+.wa small{display:block;color:#53626f;font-size:15px}
+.wa .num{display:block;font:700 clamp(28px,3.4vw,38px) "Readex Pro",sans-serif;direction:ltr;margin:6px 0 18px;color:#1d3346;white-space:nowrap}
+.wa .btn{width:100%;justify-content:center;background:#25a36a;color:#fff}
+.thq .tag{font:600 20px "Readex Pro",sans-serif;color:#e3c98a;margin-top:16px}
+.wa .site{width:100%;justify-content:center;margin-top:10px;background:#fff;color:#1d3346;border-color:#1d3346}
+.wa .hrs{margin-top:12px;font-size:14px}
+.thq .bgst{position:absolute;inset-inline-end:-60px;top:-60px;width:320px;height:320px;opacity:.08}
+@media(max-width:760px){.badge{font-size:13.5px}.thq .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(22px,7.4vw,40px)}}
+.cgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.cgrid2>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.chk{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.chk li{position:relative;padding-inline-start:28px;font-size:16px}
+.chk li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:14px;height:14px;border-radius:4px;background:#4fb3a6}
+@media(max-width:760px){.qgrid,.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.pj{background:var(--bg);border-radius:20px;padding:26px}
+.pj b{display:block;font:700 34px "Readex Pro",sans-serif;color:#2e8b80;line-height:1.1;margin-bottom:8px}
+.pj p{color:var(--mute);font-size:15px;margin-top:6px}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.cgrid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="star8" d="M0,-100 L29,-71 L71,-71 L71,-29 L100,0 L71,29 L71,71 L29,71 L0,100 L-29,71 L-71,71 L-71,29 L-100,0 L-71,-29 L-71,-71 L-29,-71 Z"/>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg width="34" height="34" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star8" fill="#4fb3a6"/><text x="0" y="30" text-anchor="middle" font-size="86" font-family="Readex Pro" font-weight="700" fill="#1d3346">ج</text></svg>د. جبريل العبدلي</a>
+    <div class="links">
+      <a href="#about">نبذة</a><a href="#services">الخدمات</a><a href="#journey">المسيرة</a><a href="#work">الإنجازات</a><a href="#creds">الاعتمادات</a><a href="#thiqa">ثقة</a><a href="#contact">تواصل</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <p class="hello">مرحباً بكم، أنا</p>
+        <h1>د. جبريل بن يحيى العبدلي</h1>
+        <p class="role">خبير ممارس تطوير مهني، المعهد الوطني للتطوير المهني التعليمي</p>
+        <p class="pitch">أكثر من ٢٤ عاماً في قطاع التعليم، من تدريس الفيزياء إلى الإشراف التربوي إلى قيادة وحدات الأداء والتميز المدرسي. أعمل اليوم مدرباً خبيراً في مبادرة التطوير المهني للمعلمين وقيادات المدارس، وخبير استشارات تعليمية وتربوية مرخّصاً من وزارة التجارة.</p>
+        <a class="badge" href="#thiqa"><svg width="22" height="22" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star8" fill="#e3c98a"/></svg><span><b>ثقة للخدمات التعليمية والتقنية</b> • مكتب خدمات مرخّص</span></a>
+        <div class="cta">
+          <a class="btn pri" href="#contact">اطلب استشارة أو برنامجاً تدريبياً</a>
+          <a class="btn ghost" href="#services">تصفّح الخدمات</a>
+        </div>
+      </div>
+      <svg class="seal fig" viewBox="0 0 520 600" role="img" aria-label="د. جبريل العبدلي">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2f5572"/><stop offset="1" stop-color="#1d3346"/></radialGradient>
+          <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6cc3b7"/><stop offset="1" stop-color="#3a8f86"/></linearGradient>
+        </defs>
+        <circle cx="260" cy="270" r="250" fill="url(#glow)"/>
+        <g class="spin"><g id="ring" fill="none" stroke="#a9c9dc" stroke-opacity=".35" stroke-width="1.5"></g></g>
+        <g transform="translate(260 270) scale(1.9)"><use href="#star8" fill="url(#face)" opacity=".9"/></g>
+        <g transform="translate(260 270) scale(1.9)" fill="none" stroke="#d6efeb" stroke-width="1" opacity=".7"><use href="#star8" transform="scale(.88)"/></g>
+        <image href="figure.webp" x="20" y="0" width="480" height="600" preserveAspectRatio="xMidYMax meet"/>
+      </svg>
+    </div>
+    <div class="strip">
+      <div><b>+٢٤ سنة</b><span>في قطاع التعليم</span></div>
+      <div><b>+١٠٠٠ ساعة</b><span>تدريب منفّذة موثقة</span></div>
+      <div><b>٥٤ برنامجاً</b><span>تدريبياً منفّذاً</span></div>
+      <div><b>+١٠٠٠ متدرب</b><span>في برامج بناء القدرات</span></div>
+      <div><b>+٥٠ مدرباً</b><span>أعددتهم في برامج TOT</span></div>
+      <div><b>٥٣٩ ساعة</b><span>تطوع معتمدة</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>نبذة مهنية</h2>
+      <p class="lead">من الفصل الدراسي إلى قيادة التطوير المهني على مستوى المملكة.</p>
+      <p style="margin-top:22px">خبير ممارس تطوير مهني معتمد من المعهد الوطني للتطوير المهني التعليمي، أعمل حالياً مدرباً خبيراً في المعهد ضمن مبادرة التطوير المهني للمعلمين وقيادات المدارس، إحدى مبادرات برنامج تنمية القدرات البشرية في رؤية السعودية ٢٠٣٠.</p>
+      <p>بدأت معلماً للفيزياء، ثم مشرفاً تربوياً، ثم قائداً لوحدات الأداء والتميز المدرسي في إدارة تعليم جازان. لدي سجل تدريبي موثق رسمياً يتجاوز ١٠٠٠ ساعة في ٥٤ برنامجاً، شمل تدريب أكثر من ٣٠٠ معلم على توظيف التقنية، وتأهيل المعلمين الجدد، وإعداد أكثر من ٥٠ مدرباً ومدربة.</p>
+      <p>حاصل على الدكتوراه في المناهج وطرق التدريس من جامعة الإمام محمد بن سعود الإسلامية، وخبير استشارات تعليمية وتربوية مرخّص من وزارة التجارة (فئة خبير) عبر مكتب «ثقة للخدمات التعليمية والتقنية»، مكتب خدمات مرخّص، وأخصائي تقويم مدرسي معتمد من هيئة تقويم التعليم والتدريب، ومستشار معتمد لمعيار ربيز (PQASSO) للجودة.</p>
+      <div class="tags"><span>التطوير المهني</span><span>تدريب المعلمين</span><span>إعداد المدربين TOT</span><span>التقويم المدرسي</span><span>مؤشرات الأداء</span><span>التميز المؤسسي والحوكمة</span><span>STEM</span><span>الذكاء الاصطناعي في التعليم</span><span>Power BI</span></div>
+    </div>
+    <aside class="facts">
+      <img class="pp" src="photo.jpg" alt="د. جبريل العبدلي" width="96" height="96">
+      <dl>
+        <dt>الاسم</dt><dd>د. جبريل بن يحيى العبدلي</dd>
+        <dt>العمل الحالي</dt><dd>مدرب خبير، المعهد الوطني للتطوير المهني التعليمي</dd>
+        <dt>الترخيص</dt><dd>خبير استشارات تعليمية وتربوية، وزارة التجارة</dd>
+        <dt>المنطقة</dt><dd>جازان، أبو عريش</dd>
+        <dt>اللغات</dt><dd>العربية، الإنجليزية (متوسطة)</dd>
+        <dt>طريقة العمل</dt><dd>حضورياً وعن بُعد</dd>
+      </dl>
+      <div class="cta" style="margin-top:22px"><a class="btn dark" href="#contact">تواصل معي</a></div>
+    </aside>
+  </div>
+</section>
+
+<section class="band svc" id="services">
+  <div class="wrap">
+    <h2>مجالات الخبرة التدريبية والاستشارية</h2>
+    <p class="lead">للمدارس وإدارات التعليم والجمعيات والمؤسسات التعليمية.</p>
+    <div class="sgrid" id="sgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="journey">
+  <div class="wrap">
+    <h2>المسيرة المهنية</h2>
+    <p class="lead">رحلة مهنية تتجاوز ٢٤ عاماً في قطاع التعليم.</p>
+    <div class="cbar" id="cbar">
+      <div class="bar">
+        <div style="flex-grow:6;background:#6cc3b7">التدريس</div>
+        <div style="flex-grow:12;background:#2b4a63">الإشراف التربوي</div>
+        <div class="sm" style="flex-grow:5;background:#1d3346">الأداء والتميز</div>
+        <div class="sm" style="flex-grow:1.3;background:#b08a3e"></div>
+      </div>
+      <div class="yrs"><span style="left:0">2003</span><span style="left:24.7%">2009</span><span style="left:45.3%">2014</span><span style="left:74.1%">2021</span><span style="left:100%">2026</span></div>
+      <div class="lg"><span><i style="background:#6cc3b7"></i>معلم فيزياء، ٦ سنوات</span><span><i style="background:#2b4a63"></i>مشرف تربوي، ١٢ سنة</span><span><i style="background:#1d3346"></i>قيادة الأداء والتميز، ٥ سنوات</span><span><i style="background:#b08a3e"></i>المعهد الوطني للتطوير المهني</span></div>
+    </div>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section class="band svc" id="work">
+  <div class="wrap">
+    <h2>مشاريع ونتائج مختارة</h2>
+    <p class="lead">أثر موثّق في التدريب والتميز والعمل المجتمعي.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="quals">
+  <div class="wrap">
+    <h2>المؤهلات العلمية</h2>
+    <div class="qgrid" id="qgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="creds" style="padding-top:0">
+  <div class="wrap">
+    <h2>الاعتمادات والعضويات</h2>
+    <p class="lead">اعتمادات تدريبية واستشارية من جهات محلية ودولية.</p>
+    <div class="cgrid2">
+      <div><h3>الاعتمادات والتراخيص</h3><ul class="chk" id="certs"></ul></div>
+      <div><h3>العضويات والتأهيل التخصصي</h3><ul class="chk" id="mems"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band thq" id="thiqa">
+  <svg class="bgst" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star8" fill="#fff"/></svg>
+  <div class="wrap">
+    <div>
+      <div class="mark"><svg viewBox="-110 -110 220 220" aria-hidden="true"><use href="#star8" fill="#e3c98a"/><text x="0" y="34" text-anchor="middle" font-size="92" font-family="Readex Pro" font-weight="700" fill="#1d3346">ث</text></svg><div><div class="nm">ثقة للخدمات التعليمية والتقنية</div><span class="lic">مكتب خدمات مرخّص</span></div></div>
+      <p class="tag">خطة تثق بها، وأثر تراه</p>
+      <p class="d">خدمات تعليمية وتدريبية وتصميمية وتقنية. مكتب مرخّص من وزارة التجارة (فئة خبير)، يقدّم خدماته للطلاب والمعلمين والمدارس وطلاب الدراسات العليا.</p>
+      <ul><li>الإرشاد الأكاديمي</li><li>التطوير المهني للمعلمين والقادة</li><li>الخدمات المدرسية والتقويم</li><li>الخدمات البحثية</li><li>ملفات الإنجاز والحقائب التدريبية</li><li>التقارير المدرسية</li></ul>
+    </div>
+    <div class="wa">
+      <small>للتواصل مع مكتب ثقة عبر واتساب</small>
+      <span class="num">053 153 1267</span>
+      <a class="btn" href="https://wa.me/966531531267"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>راسل ثقة على واتساب</a>
+      <a class="btn site" href="https://jbreel.github.io/thiqa-site/">زيارة موقع ثقة</a>
+      <small class="hrs">نرد يومياً من ٩ صباحاً إلى ٩ مساءً</small>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>كيف نعمل معاً</h2>
+    <p class="lead">أربع خطوات واضحة من أول تواصل حتى قياس الأثر.</p>
+    <div class="steps">
+      <div class="st"><b>١</b><h3>نحدد الاحتياج</h3><p>لقاء قصير أتعرف فيه على جهتك وأهدافك والفئة المستهدفة.</p></div>
+      <div class="st"><b>٢</b><h3>نصمم الحل</h3><p>برنامج تدريبي أو خطة استشارية مكتوبة بالمخرجات والمدة.</p></div>
+      <div class="st"><b>٣</b><h3>ننفّذ</h3><p>تدريب تفاعلي أو مرافقة استشارية، حضورياً أو عن بُعد.</p></div>
+      <div class="st"><b>٤</b><h3>نقيس الأثر</h3><p>تقويم وتقرير بالنتائج ومؤشرات الأداء وتوصيات للتحسين.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>لنتعاون</h2>
+      <p class="lead">للبرامج التدريبية والاستشارات التعليمية والتربوية وورش العمل، يسعدني تواصلكم عبر مكتب «ثقة للخدمات التعليمية والتقنية»، مكتب خدمات مرخّص.</p>
+      <ul class="ch">
+        <li><a href="https://wa.me/966531531267"><svg width="22" height="22" viewBox="0 0 24 24" fill="#e3c98a" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>واتساب مكتب ثقة<span>0531531267</span></a></li>
+        <li><a href="https://jbreel.github.io/thiqa-site/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e3c98a" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>موقع ثقة<span>jbreel.github.io/thiqa-site</span></a></li>
+        <li><a href="https://wa.me/966554486142"><svg width="22" height="22" viewBox="0 0 24 24" fill="#a9c9dc" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>واتساب شخصي<span>0554486142</span></a></li>
+        <li><a href="mailto:gssk11@hotmail.com"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a9c9dc" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>البريد<span>gssk11@hotmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/jbreelalabdli"><svg width="22" height="22" viewBox="0 0 24 24" fill="#a9c9dc" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>لينكدإن<span>in/jbreelalabdli</span></a></li>
+        <li><a href="https://x.com/jbreelalabdli"><svg width="22" height="22" viewBox="0 0 24 24" fill="#a9c9dc" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg>إكس<span>@jbreelalabdli</span></a></li>
+      </ul>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label for="nm">الاسم أو الجهة<input id="nm" required autocomplete="name"></label>
+        <label for="ph">رقم الجوال<input id="ph" type="tel" inputmode="tel" dir="ltr" autocomplete="tel"></label>
+      </div>
+      <label for="sv">الخدمة المطلوبة<select id="sv"></select></label>
+      <label for="ms">تفاصيل الطلب<textarea id="ms" required placeholder="الفئة المستهدفة، العدد التقريبي، الموعد المقترح"></textarea></label>
+      <button class="btn pri" type="submit">أرسل عبر واتساب</button>
+      <p class="ok" id="ok" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> د. جبريل العبدلي. جميع الحقوق محفوظة.</span>
+    <a href="#top">العودة للأعلى</a>
+  </div>
+</footer>
+
+<script>
+{
+const S=[
+ {t:"تدريب المعلمين وتطويرهم وتأهيلهم",d:"برامج المعلمين الجدد وطرائق التدريس.",l:["طرائق التدريس الحديثة","تعليم STEM","توظيف التقنية والذكاء الاصطناعي في التعليم"],i:"M8 34h32M12 34V18l12-6 12 6v16M20 34v-8h8v8"},
+ {t:"بناء خطط التطوير المهني",d:"من الاحتياج إلى قياس الأثر في الصف.",l:["تحديد الاحتياجات التدريبية","تصميم الخطة السنوية للتطوير المهني","قياس أثر التدريب على الممارسة الصفية"],i:"M8 40h32M14 40V24M24 40V14M34 40V20"},
+ {t:"إعداد المدربين TOT وتصميم الحقائب",d:"تأهيل المدربين وفق منهجيات التدريب الحديثة.",l:["إعداد وتأهيل المدربين","تصميم الحقائب التدريبية","تقييم البرامج التدريبية"],i:"M24 10a5 5 0 1 1 0 .1M14 40c0-6 4-10 10-10s10 4 10 10M8 22a3 3 0 1 1 0 .1M40 22a3 3 0 1 1 0 .1"},
+ {t:"التقويم المدرسي",d:"تهيئة المدارس للتقويم الذاتي والخارجي.",l:["عمليات التقويم الذاتي والخارجي","بناء مؤشرات الأداء","خطط تحسين مستندة إلى النتائج"],i:"M12 8h18l8 8v24H12zM30 8v8h8M18 24h14M18 30h14M18 36h8"},
+ {t:"التميز المؤسسي والحوكمة",d:"تأهيل الجمعيات والمؤسسات التعليمية لمعايير التميز.",l:["التقييم الذاتي","خطة التحسين","ملف الأدلة والشواهد"],i:"M24 8l4.5 10.5L40 20l-8.5 7.5L34 39l-10-6-10 6 2.5-11.5L8 20l11.5-1.5L24 8Z"},
+ {t:"الاستشارات التقنية التعليمية",d:"حلول رقمية للتعليم والمتابعة.",l:["المنصات التعليمية والفصول الافتراضية","أدوات القياس والتقويم الإلكترونية","لوحات متابعة الأداء Power BI"],i:"M16 16h16v16H16zM20 8v8M28 8v8M20 32v8M28 32v8M8 20h8M8 28h8M32 20h8M32 28h8"}
+];
+const T=[
+ {y:"سبتمبر ٢٠٢٦ – الآن",t:"مدرب خبير، مبادرة التطوير المهني للمعلمين وقيادات المدارس",o:"المعهد الوطني للتطوير المهني التعليمي NIEPD",d:"تقديم برامج التطوير المهني للمعلمين ضمن المبادرة، إحدى مبادرات برنامج تنمية القدرات البشرية في رؤية السعودية ٢٠٣٠."},
+ {y:"يناير – سبتمبر ٢٠٢٦",t:"أخصائي وحدة دعم التميز المدرسي",o:"الإدارة العامة للتعليم بمنطقة جازان",d:"دعم المدارس في بناء منظومات التميز: تشخيص الواقع، وخطط التطوير والتحسين، ومتابعة مؤشرات الأداء، وتأهيل القيادات والمعلمين."},
+ {y:"٢٠٢٥",t:"أخصائي أداء التعليم، منسق قطاع تعليم أبو عريش",o:"الإدارة العامة للتعليم بمنطقة جازان",d:"تحليل مؤشرات أداء التعليم على مستوى الإدارة، وتنسيق أعمال القطاع، ومتابعة خطط التحسين المبنية على النتائج."},
+ {y:"٢٠٢٤",t:"رئيس أداء التعليم",o:"مكتب التعليم بمحافظة أبو عريش",d:"قيادة منظومة أداء التعليم: بناء المؤشرات ومتابعتها، وتحليل النتائج، وتوجيه المدارس في خطط التطوير."},
+ {y:"٢٠٢١ – ٢٠٢٣",t:"رئيس الوحدة الإشرافية، مشرف تربوي",o:"مكتب التعليم بمحافظة أبو عريش",d:"قيادة الوحدة الإشرافية وإدارة قسم التربية العلمية، وتنفيذ برامج في مؤشرات الأداء المدرسي ومعايير الاختبار الجيد."},
+ {y:"٢٠١٤ – ٢٠٢١",t:"مشرف تربوي، التربية العلمية",o:"إدارة تعليم جازان",d:"تخللها الإيفاد الداخلي لدراسة الماجستير بجامعة الملك خالد (٢٠١٤ – ٢٠١٦)."},
+ {y:"٢٠٠٩ – ٢٠١٤",t:"مشرف فيزياء ومنسق الجودة الشاملة وجائزة التميز",o:"مكتب التعليم بمحافظة العارضة",d:"إدارة قسم التربية العلمية وتقييم معلمي العلوم، وتنسيق الجودة الشاملة وجائزة التميز، وشؤون المعلمين والتقويم والقياس."},
+ {y:"٢٠٠٣ – ٢٠٠٩",t:"معلم فيزياء، رائد نشاط وقائد فرقة كشفية",o:"مدارس التعليم العام، محايل عسير وجازان",d:"تدريس الفيزياء للمرحلة الثانوية، وريادة النشاط الطلابي، وتدريب المعلمين والطلاب على توظيف التقنية."}
+];
+const P=[
+ {n:"+٥٠",t:"إعداد المدربين TOT",d:"تأهيل أكثر من ٥٠ مدرباً ومدربة، منهم مدربو حقيبة قوة التطوع (٦٠ ساعة) مع مؤسسة العنود الخيرية."},
+ {n:"+١٠٠٠",t:"حقيبة «قوة التطوع»",d:"تدريب أكثر من ألف شاب وشابة مع مركز وارف والرئاسة العامة لرعاية الشباب بجازان ومكاتب التعليم."},
+ {n:"+٣٠٠",t:"توظيف التقنية في التعليم",d:"تدريب أكثر من ٣٠٠ معلم على استخدام التقنية في التعليم في إدارة تعليم جازان."},
+ {n:"١٠",t:"برامج الأداء والتقويم",d:"١٠ برامج بمجموع ٦٦ ساعة في مؤشرات الأداء المدرسي وخطط التحسين والاختبارات المعيارية (١٤٤٤ – ١٤٤٥هـ)."},
+ {n:"+٣٢٠",t:"برامج الحاسب، جامعة جازان",d:"١٢٠ ساعة في الرخصة الدولية ICDL وأكثر من ٢٠٠ ساعة في مهارات الحاسب والأعمال المكتبية."},
+ {n:"٦ أشهر",t:"التميز المؤسسي غير الربحي",d:"تأسيس نظام التميز المؤسسي لجمعية شريان، وبرنامج «التقييم الذاتي نحو التميز» مع جمعية مطورون."}
+];
+const Q=[
+ {d:"دكتوراه",t:"المناهج وطرق التدريس العامة",u:"جامعة الإمام محمد بن سعود الإسلامية، كلية التربية، ٢٠٢٦"},
+ {d:"ماجستير",t:"المناهج وطرق تدريس العلوم",u:"جامعة الملك خالد، بتقدير ممتاز مع مرتبة الشرف، ٢٠١٦"},
+ {d:"بكالوريوس",t:"التربية في الفيزياء",u:"جامعة الملك خالد، كلية التربية، ٢٠٠٣"}
+];
+const C=["خبير ممارس تطوير مهني، المعهد الوطني للتطوير المهني التعليمي","ترخيص مزاولة الاستشارات التعليمية والتربوية، فئة خبير، وزارة التجارة","أخصائي التقويم المدرسي، هيئة تقويم التعليم والتدريب","مدرب محترف معتمد في طرائق التدريس وتوظيف التكنولوجيا في العلوم (ثلاثة مستويات)، بيرسون","مدرب مايكروسوفت خبير في التعلم الإلكتروني وتوظيف التقنية","مدرب مركزي معتمد، مشروع تطوير العلوم والرياضيات، وزارة التعليم","محكّم معتمد في مسابقات الابتكارات العلمية، موهبة","مستشار معتمد لمعيار ربيز، النسخة العربية من PQASSO","مستشار الجودة والتميز المؤسسي، شركة تام وجمعية مطورون","سفير للجودة، الهيئة السعودية للمواصفات والمقاييس والجودة","مدرب معتمد في التطوع والمناعة الفكرية، مركز العنود الدولي للتدريب"];
+const M=["أخصائي الحوكمة ومحترف تقنية المعلومات في القطاع غير الربحي، أكاديمية الفوزان","إدارة المشاريع الاحترافية، والتخطيط الاستراتيجي، وقياس مؤشرات الأداء","برنامج إعداد وتأهيل القادة (عام كامل)، وزارة التعليم","Power BI لتحليل البيانات ولوحات المتابعة (٢٠٢٥)","عضو مؤسس، جمعية حرف التعليمية بالعارضة","عضو الجمعية الفيزيائية السعودية ونادي المايكروبت","عضو مجالس جهات تطوعية ومستشار تقني في جهات غير ربحية","مؤسس مبادرة «عطاء الفيزياء» لتبسيط المفاهيم الفيزيائية","٥٣٩ ساعة تطوع معتمدة في المنصة الوطنية للعمل التطوعي"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+$("sgrid").innerHTML=S.map(s=>`<article class="s"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#1d3346"/><path d="${s.i}" fill="none" stroke="#4fb3a6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
+$("tl").innerHTML=T.map(x=>`<div class="ti"><time>${esc(x.y)}</time><div><h3>${esc(x.t)}</h3><p class="org">${esc(x.o)}</p><p>${esc(x.d)}</p></div></div>`).join("");
+$("qgrid").innerHTML=Q.map(q=>`<article class="q"><b>${esc(q.d)}</b><h3>${esc(q.t)}</h3><p>${esc(q.u)}</p></article>`).join("");
+$("pgrid").innerHTML=P.map(x=>`<article class="pj"><b>${esc(x.n)}</b><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></article>`).join("");
+$("certs").innerHTML=C.map(x=>`<li>${esc(x)}</li>`).join("");
+$("mems").innerHTML=M.map(x=>`<li>${esc(x)}</li>`).join("");
+let rg="";for(let i=0;i<48;i++){rg+=`<line x1="260" y1="34" x2="260" y2="${i%2?50:62}" transform="rotate(${i*7.5} 260 270)"/>`}rg+=`<circle cx="260" cy="270" r="236"/><circle cx="260" cy="270" r="200" stroke-dasharray="2 10"/>`;$("ring").innerHTML=rg;
+const sv=$("sv");sv.innerHTML=S.map(s=>`<option>${esc(s.t)}</option>`).join("")+"<option>أخرى</option>";
+$("yr").textContent=new Date().getFullYear();
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if("IntersectionObserver" in window){
+  document.documentElement.classList.add("js");
+  const targets=[...document.querySelectorAll(".band h2,.band .lead,.s,.ti,.pj,.q,.cgrid2>div,.st,.facts,#cbar")];
+  targets.forEach(el=>el.classList.add("rv"));
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+  targets.forEach(el=>io.observe(el));
+  const AR="٠١٢٣٤٥٦٧٨٩",toLat=t=>t.replace(/[٠-٩]/g,d=>AR.indexOf(d)),toAr=n=>String(n).replace(/\d/g,d=>AR[d]);
+  const nums=[...document.querySelectorAll(".strip b,.pj b")].map(el=>{const m=toLat(el.textContent).match(/(\d+)/);return m?{el,orig:el.textContent,n:+m[1],pre:el.textContent.slice(0,el.textContent.search(/[0-9٠-٩]/)),post:el.textContent.slice(el.textContent.search(/[0-9٠-٩]/)+m[1].length)}:null}).filter(Boolean);
+  const run=o=>{if(reduce)return;const t0=performance.now(),d=1600;const step=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(o.n*(1-Math.pow(1-k,3)));o.el.textContent=o.pre+toAr(v)+o.post;if(k<1)requestAnimationFrame(step);else o.el.textContent=o.orig};requestAnimationFrame(step);setTimeout(()=>{o.el.textContent=o.orig},d+400)};
+  const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const o=nums.find(x=>x.el===e.target);if(o)run(o);cio.unobserve(e.target)}})},{threshold:.6});
+  nums.forEach(o=>cio.observe(o.el));
+}
+const ok=$("ok");
+$("f").addEventListener("submit",e=>{e.preventDefault();const n=$("nm").value.trim(),m=$("ms").value.trim(),p=$("ph").value.trim();if(!n||!m){ok.hidden=false;ok.textContent="فضلاً اكتب الاسم وتفاصيل الطلب.";return}const txt=`السلام عليكم د. جبريل، معك ${n}${p?" ("+p+")":""}\nالخدمة: ${sv.value}\n${m}`;ok.hidden=false;ok.textContent="رسالتك جاهزة. ";const a=document.createElement("a");a.href="https://wa.me/966531531267?text="+encodeURIComponent(txt);a.target="_blank";a.rel="noopener";a.textContent="افتح واتساب لإرسالها";ok.append(a)});
+}
+</script>
+</body>
+</html>
